@@ -1,121 +1,263 @@
-&#x20;\<div align="center">
+![CUYARA Banner](https://capsule-render.vercel.app/api?type=waving&height=240&color=0:09090B,35:8B2BE2,75:E92E9A,100:09090B&text=CUYARA&fontSize=76&fontColor=FFFFFF&fontAlignY=38&desc=WHATSAPP%20AUTOMATION%20FOR%20ANDROID&descAlignY=58&animation=fadeIn)
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&height=220&color=0\:E92E9A,50:8B2BE2,100:17121F&text=CUYARA&fontSize=72&fontColor=FFFFFF&fontAlignY=38&desc=WhatsApp%20Automation%20for%20Android&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=220\&color=0\:E92E9A,50:8B2BE2,100:17121F\&text=CUYARA\&fontSize=72\&fontColor=FFFFFF\&fontAlignY=38\&desc=WhatsApp%20Automation%20for%20Android\&descAlignY=58\&animation=fadeIn)" width="100%" />
+<div align="center">
 
 # CUYARA
 
-### Next-Generation WhatsApp Automation on Android
+### Android WhatsApp Multi-Device Automation
 
-**Powerful. Flexible. Independent.**
+**One application. Multiple accounts. Independent automation.**
 
-\<p>   \<img src="[https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge\&logo=android\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Language-Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white](https://img.shields.io/badge/Language-Kotlin-7F52FF?style=for-the-badge\&logo=kotlin\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Runtime-Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Runtime-Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Status-In%20Development-E92E9A?style=for-the-badge](https://img.shields.io/badge/Status-In%20Development-E92E9A?style=for-the-badge)" /> \</p>
+[![Android](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/)
+[![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
+[![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/compose)
+[![Node.js](https://img.shields.io/badge/Runtime-Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
+[![Baileys](https://img.shields.io/badge/WhatsApp-Baileys-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://github.com/WhiskeySockets/Baileys)
+[![Development](https://img.shields.io/badge/Status-Under%20Development-E92E9A?style=for-the-badge)](https://github.com/itsme-cuya/CURAYA-MD)
 
-\<p>   \<a href="[https://github.com/itsme-cuya/CURAYA-MD/releases](https://github.com/itsme-cuya/CURAYA-MD/releases)">     \<img src="[https://img.shields.io/badge/Download-Latest%20Release-E92E9A?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Download-Latest%20Release-E92E9A?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://github.com/itsme-cuya/curaya](https://github.com/itsme-cuya/curaya)">     \<img src="[https://img.shields.io/badge/Source-Code-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/Source-Code-181717?style=for-the-badge\&logo=github)" />   \</a> \</p>
+[**DOWNLOAD RELEASES**](https://github.com/itsme-cuya/CURAYA-MD/releases) · [**SOURCE REPOSITORY**](https://github.com/itsme-cuya/curaya) · [**DEVELOPER**](https://github.com/itsme-cuya)
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=3000&pause=900&color=E92E9A&center=true&vCenter=true&width=600&lines=One+App.+Multiple+WhatsApp+Accounts.;Built+for+Android.;Designed+for+flexibility.;Automation+without+compromise](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=17\&duration=3000\&pause=900\&color=E92E9A\&center=true\&vCenter=true\&width=600\&lines=One+App.+Multiple+WhatsApp+Accounts.;Built+for+Android.;Designed+for+flexibility.;Automation+without+compromise)." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=900&color=E92E9A&center=true&vCenter=true&width=650&lines=Built+for+Android.;Designed+for+multiple+WhatsApp+accounts.;Independent+sessions.+Independent+lifecycles.;Automation+meets+modern+mobile+experience." alt="CUYARA animated tagline" />
 
-\</div>
+</div>
 
 ---
 
-## ✨ About CUYARA
+## 01 — About the Project
 
-**CUYARA** is an Android-based WhatsApp automation application designed to bring flexible bot management into a modern mobile experience.
+**CUYARA** is an Android-focused WhatsApp automation project designed to bring bot management, account connectivity, and automation capabilities into one mobile application.
 
-The project aims to combine a native Android interface with a Node.js-based automation runtime, giving users a centralized environment to manage their WhatsApp automation accounts.
+Instead of requiring users to manage separate bot environments, CUYARA is being developed around a centralized Android dashboard with an integrated automation runtime.
 
-CUYARA is being developed with a focus on performance, account isolation, usability, and extensibility.
+The project combines a native Android application architecture with a Node.js runtime and Baileys-based WhatsApp connectivity.
 
-## 🚀 Project Highlights
+Its primary direction is to make WhatsApp automation easier to manage directly from an Android device.
 
-| Feature                    | Description                                 |
-| -------------------------- | ------------------------------------------- |
-| 📱 Native Android          | Android-first application experience        |
-| 🔗 WhatsApp Integration    | Baileys-based WhatsApp connectivity         |
-| 👥 Multi-Account           | Designed for concurrent account management  |
-| ⚙️ Runtime Management      | Individual account lifecycle management     |
-| 🔐 Session Isolation       | Separate authentication and session storage |
-| 🎨 Modern Dashboard        | Premium dark interface with magenta accents |
-| 🧩 Extensible Architecture | Modular foundation for future capabilities  |
+### Project Philosophy
 
-> Features are subject to development progress. This repository's release notes are the source of truth for currently available functionality.
+- **Mobile First** — designed around the Android experience.
+- **Multi-Account** — designed to manage multiple WhatsApp accounts concurrently.
+- **Isolation** — each account should have independent sessions and runtime resources.
+- **Modularity** — automation components should remain maintainable and extensible.
+- **User Control** — account operations and session management should be explicit.
+- **Modern Experience** — a clean, responsive interface with a premium dark visual identity.
 
-## 🖥️ Technology Stack
+## 02 — Core Capabilities & Architecture Goals
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square\&logo=kotlin\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square\&logo=jetpackcompose\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Material%203-6750A4?style=flat-square](https://img.shields.io/badge/Material%203-6750A4?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=nodedotjs\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Baileys-25D366?style=flat-square&logo=whatsapp&logoColor=white](https://img.shields.io/badge/Baileys-25D366?style=flat-square\&logo=whatsapp\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Android%20ARM64-3DDC84?style=flat-square&logo=android&logoColor=white](https://img.shields.io/badge/Android%20ARM64-3DDC84?style=flat-square\&logo=android\&logoColor=white)" />
-\</p>
+The following describes the intended product architecture. It does not imply that every capability is already available in a verified public release.
 
-## 📥 Download
+| Component | Description |
+|---|---|
+| Android Application | Native Android application interface |
+| Multi-Account Manager | Centralized management of multiple bot accounts |
+| Independent Connections | Separate WhatsApp socket and lifecycle per account |
+| Session Management | Account-specific authentication and session storage |
+| Pairing Management | Independent account pairing and reconnection |
+| Runtime Integration | Node.js execution within the Android application |
+| WhatsApp Connectivity | Baileys-based connection architecture |
+| Command Architecture | Modular command and plugin integration |
+| Account Controls | Individual start, stop, reconnect, and logout operations |
+| Session Deletion | Account-scoped session removal with confirmation |
+| Runtime Dashboard | Account status and operational information |
 
-\<div align="center">
+### Multi-Account Architecture
 
-### Get the latest CUYARA release
+A major architectural objective of CUYARA is concurrent multi-account operation.
 
-\<a href="[https://github.com/itsme-cuya/CURAYA-MD/releases](https://github.com/itsme-cuya/CURAYA-MD/releases)">
-&#x20; \<img src="[https://img.shields.io/badge/GET%20CUYARA-LATEST%20RELEASE-E92E9A?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GET%20CUYARA-LATEST%20RELEASE-E92E9A?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
+Each WhatsApp account is intended to maintain its own isolated resources:
 
-**Download APKs and view version history from the Releases page.**
+- Connection socket.
+- Authentication credentials.
+- Session storage.
+- Account configuration.
+- Runtime context.
+- Database and cache.
+- Event listeners.
+- Connection lifecycle.
 
-\</div>
+This separation is important: operations on one account should not unexpectedly interrupt another account.
 
-## 🛠️ Development Status
+### Account Session Management
+
+CUYARA is designed around individual session controls.
+
+Deleting a session should only affect the selected account. It should not clear the entire application data or remove the sessions of other accounts.
+
+A deleted account will need to pair again through a new QR session.
+
+## 03 — Technology Stack
+
+| Technology | Role |
+|---|---|
+| Kotlin | Native Android development |
+| Jetpack Compose | Declarative Android UI |
+| Material 3 | Modern interface components |
+| Javet | Java-to-Node.js runtime integration |
+| Node.js | JavaScript automation runtime |
+| Baileys | WhatsApp Web connectivity |
+| Android ARM64 | Target native runtime architecture |
+| Gradle | Android build system |
+
+### Application Identity
+
+| Property | Value |
+|---|---|
+| Application Name | CUYARA |
+| Application ID | `com.cuyara.android` |
+| Platform | Android |
+| UI Framework | Jetpack Compose |
+| Design System | Material 3 |
+| Runtime Direction | Node.js + Baileys |
+| Target Architecture | ARM64 (`arm64-v8a`) |
+
+## 04 — User Interface & Visual Identity
+
+CUYARA uses a premium dark interface concept with magenta and purple accents.
+
+The visual direction is intended to provide a consistent experience across the dashboard, account management, settings, and runtime console.
+
+**Primary visual palette**
+
+| Color | Hex |
+|---|---|
+| Background | `#09090B` |
+| Surface | `#141217` |
+| Elevated Surface | `#1C1720` |
+| Primary Accent | `#E92E9A` |
+| Accent Hover | `#F44BAA` |
+| Primary Text | `#F6F2F6` |
+| Secondary Text | `#AAA1AC` |
+| Success | `#35C98A` |
+| Warning | `#F0B44D` |
+| Error | `#F06476` |
+
+The design prioritizes readability, clear account status indicators, and accessible controls.
+
+## 05 — Project Structure & Repositories
+
+CUYARA separates its public distribution channel from its private development source.
+
+| Repository | Purpose | Access |
+|---|---|---|
+| [CURAYA-MD](https://github.com/itsme-cuya/CURAYA-MD) | Public releases, APK distribution, changelogs, and documentation | Public |
+| [curaya](https://github.com/itsme-cuya/curaya) | Main development source and application workspace | Private |
+
+**Important:** The public repository is the distribution point. It is not intended to replace the private development workspace.
+
+## 06 — Download & Installation
+
+<div align="center">
+
+### Get CUYARA
+
+[![Download Latest Release](https://img.shields.io/badge/DOWNLOAD-LATEST%20RELEASE-E92E9A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/itsme-cuya/CURAYA-MD/releases)
+
+**Official public release repository**
+
+[Open all releases](https://github.com/itsme-cuya/CURAYA-MD/releases)
+
+</div>
+
+### Installation Guide
+
+1. Open the official Releases page.
+2. Select the release you want to download.
+3. Download the APK asset provided in that release.
+4. Open the downloaded APK on your Android device.
+5. Allow installation from the relevant source if Android requests permission.
+6. Complete installation and launch CUYARA.
+
+Only install packages obtained from the official repository.
+
+> If no release APK has been published, the application is not yet available for public installation.
+
+## 07 — Development & Release Status
 
 CUYARA is under active development.
 
-The public repository is intended for:
+This public repository is intended to document verified releases and their changes.
 
-- Public release announcements.
-- APK distribution.
-- Version history and changelogs.
-- User-facing documentation.
+| Development Area | Current Documentation Status |
+|---|---|
+| Android application foundation | Development target |
+| Native UI | Development target |
+| Multi-account architecture | Required architecture |
+| Independent session management | Required architecture |
+| Node.js runtime integration | Integration target |
+| Baileys connectivity | Integration target |
+| Release distribution | Published through GitHub Releases |
 
-The private source repository is maintained separately:
+Actual implementation and testing status should be determined from the corresponding release notes and verified builds.
 
-**Source Repository:**
-[https://github.com/itsme-cuya/curaya](https://github.com/itsme-cuya/curaya)
+### Release History
 
-## 👨‍💻 Developer
+See the official [Releases](https://github.com/itsme-cuya/CURAYA-MD/releases) page for available versions, downloadable packages, and changes.
 
-\<div align="center">
+## 08 — Developer
 
-\<img src="[https://capsule-render.vercel.app/api?type=rounded&height=100&color=gradient&text=ITSME.CUYA&fontSize=35&fontColor=FFFFFF&animation=fadeIn](https://capsule-render.vercel.app/api?type=rounded\&height=100\&color=gradient\&text=ITSME.CUYA\&fontSize=35\&fontColor=FFFFFF\&animation=fadeIn)" width="85%" />
+<div align="center">
+
+![Developer Banner](https://capsule-render.vercel.app/api?type=rounded&height=130&color=0:17121F,50:8B2BE2,100:E92E9A&text=ITSME.CUYA&fontSize=42&fontColor=FFFFFF&animation=fadeIn)
 
 ### SURYA ALFARIZKY
 
-**Independent Developer · Indonesia**
+**Independent Developer · ITSME.CUYA**
 
-Building mobile applications, automation systems, and practical digital tools.
+Indonesia
 
-\<p>   \<a href="[https://www.instagram.com/itsme.cuya/](https://www.instagram.com/itsme.cuya/)">     \<img src="[https://img.shields.io/badge/Instagram-itsme.cuya-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-itsme.cuya-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />   \</a>   \<a href="[https://www.tiktok.com/@itsme.cuya](https://www.tiktok.com/@itsme.cuya)">     \<img src="[https://img.shields.io/badge/TikTok-@itsme.cuya-000000?style=for-the-badge&logo=tiktok&logoColor=white](https://img.shields.io/badge/TikTok-@itsme.cuya-000000?style=for-the-badge\&logo=tiktok\&logoColor=white)" />   \</a>   \<a href="[https://wa.me/628172300004](https://wa.me/628172300004)">     \<img src="[https://img.shields.io/badge/WhatsApp-Contact-25D366?style=for-the-badge&logo=whatsapp&logoColor=white](https://img.shields.io/badge/WhatsApp-Contact-25D366?style=for-the-badge\&logo=whatsapp\&logoColor=white)" />   \</a>   \<a href="[https://www.youtube.com/@ITSME-CUYA](https://www.youtube.com/@ITSME-CUYA)">     \<img src="[https://img.shields.io/badge/YouTube-ITSME.CUYA-FF0000?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/YouTube-ITSME.CUYA-FF0000?style=for-the-badge\&logo=youtube\&logoColor=white)" />   \</a> \</p>
+Building Android applications, automation tools, and digital projects with a focus on practical functionality and thoughtful engineering.
 
-\</div>
+[![GitHub](https://img.shields.io/badge/GitHub-itsme--cuya-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/itsme-cuya)
+[![Instagram](https://img.shields.io/badge/Instagram-@itsme.cuya-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/itsme.cuya/)
+[![TikTok](https://img.shields.io/badge/TikTok-@itsme.cuya-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@itsme.cuya)
+[![YouTube](https://img.shields.io/badge/YouTube-ITSME.CUYA-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@ITSME-CUYA)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Contact-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/628172300004)
 
-## ⚠️ Disclaimer
+</div>
 
-- CUYARA is an independent project and is not affiliated with, endorsed by, or officially associated with WhatsApp or Meta.
-- WhatsApp is a trademark of Meta Platforms, Inc.
-- Use automation responsibly and comply with applicable laws and WhatsApp's terms.
-- The developer is not responsible for misuse of this software or consequences resulting from improper use.
+## 09 — Community, Feedback & Support
 
-## 📄 License
+Found a problem or have an idea to improve CUYARA?
 
-License information will be published when the project license is finalized.
+You can use the following channels:
+
+- **Bug Reports:** [GitHub Issues](https://github.com/itsme-cuya/CURAYA-MD/issues)
+- **Release Updates:** [GitHub Releases](https://github.com/itsme-cuya/CURAYA-MD/releases)
+- **Developer Profile:** [GitHub @itsme-cuya](https://github.com/itsme-cuya)
+- **Direct Contact:** [WhatsApp](https://wa.me/628172300004)
+
+When reporting a bug, include the application version, Android version, a clear description, and relevant logs where possible. Do not share WhatsApp authentication credentials, session files, private keys, or personal message contents.
+
+## 10 — Disclaimer & Responsible Use
+
+CUYARA is an independent software project. It is not affiliated with, endorsed by, or officially associated with WhatsApp or Meta Platforms, Inc.
+
+WhatsApp is a trademark of Meta Platforms, Inc.
+
+Users are responsible for how they configure and use automation features. Please respect applicable laws, platform terms, and the privacy of other people.
+
+The project should not be used for spam, harassment, unauthorized access, or other abusive activities.
+
+## 11 — License & Distribution
+
+License and redistribution terms will be specified when the project license is finalized.
+
+Until then, do not assume that the source code, application binaries, branding, or other project assets are freely licensed for redistribution or commercial use.
 
 ---
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:17121F,50:8B2BE2,100\:E92E9A](https://capsule-render.vercel.app/api?type=waving\&height=120\&section=footer\&color=0:17121F,50:8B2BE2,100\:E92E9A)" width="100%" />
+![Footer](https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&color=0:09090B,40:8B2BE2,80:E92E9A,100:09090B)
 
-**CUYARA — Built with passion by ITSME.CUYA.**
+### CUYARA
 
-\<sub>© 2026 SURYA ALFARIZKY. All rights reserved.\</sub>
+**Built with passion. Designed for mobile automation.**
 
-\</div>
+Created by **SURYA ALFARIZKY — ITSME.CUYA**
+
+[GitHub](https://github.com/itsme-cuya) · [Releases](https://github.com/itsme-cuya/CURAYA-MD/releases) · [Instagram](https://www.instagram.com/itsme.cuya/)
+
+<sub>© 2026 ITSME.CUYA. All rights reserved, subject to the project's finalized license.</sub>
+
+</div>
